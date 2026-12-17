@@ -26,7 +26,7 @@ I'm a Computer Science and Engineering (Artificial Intelligence) student interes
 
 A web-based platform designed to help students submit, track, and manage college complaints digitally.
 
-🔗 Live Project: [Campus Resolve](https://ccms-project-4cix.onrender.com)
+🔗 Live Project: [College Complaint Box](https://college-complaints-box.onrender.com)
 
 ### 📚 Currently Learning
 
